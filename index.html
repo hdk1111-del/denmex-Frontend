@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Denmex - Registro y Login</title>
+  <link rel="stylesheet" href="style.css"><!-- Se conecta el archivo CSS para darle estilos a la página -->
+</head>
+<body>
+  <div class="container">
+    <h1>Bienvenido a <span class="logo">Denmex</span></h1><!--Titulo-->
+<!-- Sección de Registro -->
+    <section class="form-section">
+      <h2>Registro</h2>
+      <form id="registerForm">
+        <!--Campos pa los datos requeridos-->
+        <input type="text" id="regUsername" name="username" placeholder="Usuario" required>
+        <input type="password" id="regPassword" name="password" placeholder="Contraseña" required>
+        <button type="submit" class="btn">Registrarse</button>
+         <!-- Botón para enviar el formulario -->
+      </form>
+      <p id="registerMsg" class="message"></p>
+    </section>
+<!-- Sección de Login -->
+    <section class="form-section">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" id="loginUsername" name="username" placeholder="Usuario" required>
+        <input type="password" id="loginPassword" name="password" placeholder="Contraseña" required>
+        <button type="submit" class="btn">Iniciar Sesión</button>
+      </form>
+      <p id="loginMsg" class="message"></p>
+      <!-- Aquí aparece un mensaje después de intentar iniciar sesión -->
+    </section>
+  </div>
+<!-- Conectamos el archivo app.js que contiene la lógica de registro y login -->
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- Cerramos-->
+
