@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Denmex - Inicio</title>
+  <link rel="stylesheet" href="inicio.css" />
+</head>
+<body>
+  <div class="container wide">
+    <h1>Bienvenido a <span class="logo">Denmex</span></h1>
+    <p>Tu espacio para leer y compartir fanfics con la comunidad.</p>
+
+    <!-- BUSCADOR -->
+    <section class="search-section">
+      <input id="searchInput" type="text" placeholder="Buscar fanfics por título, contenido o autor..." />
+      <button id="searchBtn" type="button" class="btn" style="margin-top: 10px;">🔎 Buscar</button>
+    </section>
+
+    <!-- CREAR FANFIC -->
+    <section class="form-section">
+      <h2>Crear nuevo fanfic</h2>
+      <form id="createForm">
+        <input type="text" id="titleInput" placeholder="Título del fanfic" required />
+        <textarea id="contentInput" rows="6" placeholder="Escribe aquí tu fanfic..." required></textarea>
+        <button type="submit" class="btn">Publicar fanfic</button>
+      </form>
+      <p id="createMsg" class="message"></p>
+    </section>
+
+    <!-- BIBLIOTECA -->
+    <section>
+      <h2>Biblioteca</h2>
+      <div id="library" class="fanfic-grid"></div>
+      <p id="emptyMsg" class="muted" style="display:none;">No hay fanfics para mostrar.</p>
+    </section>
+
+    <button onclick="logout()" class="btn danger" style="margin-top: 24px;">Cerrar sesión</button>
+  </div>
+
+  <script src="inicio.js"></script>
+</body>
+</html>
